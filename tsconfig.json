@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+
+    "rootDir": ".",
+    "outDir": "dist",
+
+   "strict": true,
+   "noUnusedLocals": true,
+   "noUnusedParameters": true,
+    "esModuleInterop": true,
+
+    "forceConsistentCasingInFileNames": true,
+
+    "skipLibCheck": true
+  },
+
+  "include": [
+    "src/**/*",
+    "lessons/**/*"
+  ],
+
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}

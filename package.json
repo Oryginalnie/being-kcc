@@ -1,0 +1,28 @@
+{
+  "name": "being-kcc",
+  "version": "0.1.0",
+  "description": "Reference implementation and architecture of a KCC20 Writer and Reader for Kaspa.",
+  "author": "Jacek Kozicki",
+  "license": "MIT",
+  "private": false,
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "kaspa",
+    "kcc20",
+    "blockchain",
+    "writer",
+    "reader",
+    "typescript"
+  ]
+}
+"repository": {
+  "type": "git",
+  "url": "https://github.com/TWOJ_LOGIN/being-kcc.git"
+},
+"homepage": "https://github.com/TWOJ_LOGIN/being-kcc",
