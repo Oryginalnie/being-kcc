@@ -67,14 +67,7 @@ const total = calculateTotal(selected);
 
 console.log("Selected total:", total);
 
-function calculateChange(selectedTotal: number, targetAmount: number) {
-    return selectedTotal - targetAmount;
-}
-const change = calculateChange(total, 65);
-
-console.log("Change:", change);
-
-function prepareTransfer(availableAmounts: number[], targetAmount: number) {
+function prepareTransfer({ availableAmounts, targetAmount }: { availableAmounts: number[]; targetAmount: number; }) {
     const selected = chooseInputs(availableAmounts, targetAmount);
 
     const total = calculateTotal(selected);
@@ -85,3 +78,4 @@ function prepareTransfer(availableAmounts: number[], targetAmount: number) {
     console.log("Total:", total);
     console.log("Change:", change);
 }
+export {};

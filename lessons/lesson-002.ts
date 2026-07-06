@@ -127,3 +127,4 @@ function getAmountsFromUtxos(utxos: any[]) {
 
     return amounts;
 }
+export {};

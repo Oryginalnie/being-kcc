@@ -16,10 +16,10 @@
     "skipLibCheck": true
   },
 
-  "include": [
-    "src/**/*",
-    "lessons/**/*"
-  ],
+"include": [
+  "src/**/*",
+  "examples/**/*"
+],
 
   "exclude": [
     "node_modules",

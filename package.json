@@ -6,10 +6,10 @@
   "license": "MIT",
   "private": false,
   "type": "commonjs",
-  "main": "dist/index.js",
+  "main": "dist/src/index.js",
   "scripts": {
     "build": "tsc",
-    "start": "node dist/index.js",
+    "example:validation": "node dist/examples/validation.js",
     "test": "echo \"No tests yet\""
   },
   "keywords": [
@@ -19,10 +19,13 @@
     "writer",
     "reader",
     "typescript"
-  ]
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Oryginalnie/being-kcc.git"
+  },
+  "homepage": "https://github.com/Oryginalnie/being-kcc",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
 }
-"repository": {
-  "type": "git",
-  "url": "https://github.com/TWOJ_LOGIN/being-kcc.git"
-},
-"homepage": "https://github.com/TWOJ_LOGIN/being-kcc",
